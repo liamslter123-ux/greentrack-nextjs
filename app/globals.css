@@ -103,6 +103,16 @@ details > summary::-webkit-details-marker {
 }
 .article-body a:hover { color: var(--color-darkGreen); }
 
+/* Mid-article prompt box (e.g. a mentoring nudge) */
+.article-body .article-callout {
+  background: #fff;
+  border-left: 3px solid var(--color-gold);
+  padding: 1.25rem 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+.article-body .article-callout p + p { margin-top: 0.5rem; }
+
 /* ── Reduce motion ────────────────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   *,

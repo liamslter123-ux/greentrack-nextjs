@@ -8,6 +8,16 @@ export const metadata = articleMetadata(insight)
 
 const faqs = [
   {
+    question: 'How hard is it to become an F1 engineer?',
+    answer:
+      'It is very competitive. There are only ten teams, graduate and placement schemes attract far more applicants than they have places, and most people are turned down at least once before they get in. It is not closed, though. Teams hire engineers every year, and people who build real project experience, target a specific role and keep applying, often after gaining experience elsewhere in motorsport, do get there.',
+  },
+  {
+    question: 'How do you become an F1 race engineer?',
+    answer:
+      'Race engineers are almost never hired straight from university. The usual route is a strong engineering degree, then several years in a performance, vehicle dynamics or data engineering role, often starting in junior series, sportscars or at the factory, before moving trackside. Teams promote people who understand the car in depth and can communicate calmly with a driver under pressure.',
+  },
+  {
     question: 'What degree do you need to become an F1 engineer?',
     answer:
       'Most Formula 1 engineers hold a degree in mechanical, aerospace, automotive or motorsport engineering, often at master’s level (MEng or MSc). Electrical, electronic, computer science, mathematics and physics graduates are also hired for controls, software, simulation and data roles. The degree gets you considered; practical evidence such as Formula Student or a placement is what usually gets you hired.',
@@ -54,9 +64,32 @@ export default function Article() {
         real engineering work as part of a team, and a precise understanding of the role you are applying for.
       </p>
       <p>
+        Is it hard? Yes. It is also far more achievable than it looks from the outside, if you go about it
+        the right way. This guide covers both.
+      </p>
+      <p>
         This guide is written by Doug Nevill, who spent close to 30 years in Formula 1 design and led a
         team of 30 engineers, and Nicola Nevill, who spent two decades developing early-career engineers,
         graduates and apprentices in elite motorsport.
+      </p>
+
+      <h2>How hard is it to become an F1 engineer?</h2>
+      <p>
+        Honestly, it is one of the most competitive areas of engineering to get into. There are only ten
+        Formula 1 teams, graduate schemes and placements attract far more applicants than they have places,
+        and the people you are up against are often just as passionate about the sport as you are.
+        Being turned down, sometimes more than once, is a normal part of the journey rather than a sign you
+        should give up.
+      </p>
+      <p>But it is less closed than it looks, for three reasons:</p>
+      <ul>
+        <li><strong>Teams are bigger than people think.</strong> Each one employs hundreds of people across design, aerodynamics, simulation, software, manufacturing and operations, and they recruit every year.</li>
+        <li><strong>Most applicants are not targeted.</strong> Many applications are generic. A candidate who knows exactly which role they want, and can show evidence they would be good at it, stands out quickly.</li>
+        <li><strong>There is more than one way in.</strong> Apprenticeships, placements, and experience in other racing series or with suppliers are all routes that teams respect. Very few careers in F1 follow a straight line.</li>
+      </ul>
+      <p>
+        So the real question is less &ldquo;is it hard?&rdquo; and more &ldquo;what will make my
+        application the strongest one in the pile?&rdquo; The rest of this guide is about exactly that.
       </p>
 
       <h2>What engineers actually do in a Formula 1 team</h2>
@@ -77,6 +110,28 @@ export default function Article() {
         Most of these roles are factory based. Trackside roles are a small fraction of the workforce, so
         if your goal is &ldquo;to work in F1&rdquo; rather than &ldquo;to travel with the race team&rdquo;,
         your options are much wider than you might think.
+      </p>
+
+      <h2>How to become an F1 race engineer</h2>
+      <p>
+        The race engineer is the job most people picture: the voice on the radio to the driver. Each car
+        has a race engineer, who leads the car&rsquo;s set-up and run plan over a race weekend and is the
+        driver&rsquo;s main technical contact, working alongside a performance engineer who focuses on
+        data and car performance.
+      </p>
+      <p>
+        It is not an entry-level role. Race engineers are almost never hired straight from university.
+        The usual path looks like this:
+      </p>
+      <ol>
+        <li><strong>A strong engineering degree,</strong> typically mechanical, aerospace, automotive or motorsport, with a good grounding in vehicle dynamics.</li>
+        <li><strong>Several years in a performance, vehicle dynamics or data engineering role,</strong> either at the factory or trackside in another series. Junior single-seaters, GT and sportscar racing are common training grounds, because engineers there get real responsibility early.</li>
+        <li><strong>A move up to performance engineer,</strong> working closely with a race engineer and learning how decisions are made over a weekend.</li>
+        <li><strong>Race engineer,</strong> once the team trusts you to understand the whole car and to communicate clearly with a driver when the pressure is highest.</li>
+      </ol>
+      <p>
+        If trackside is your goal, start with vehicle dynamics, data analysis and the habit of explaining
+        technical decisions simply. Those are the skills that get people promoted into the role.
       </p>
 
       <h2>The main routes in</h2>
@@ -101,11 +156,12 @@ export default function Article() {
         series or an advanced engineering company is valuable experience in its own right, and teams
         recognise it.
       </p>
-      <h3>4. Apprenticeships and degree apprenticeships</h3>
+      <h3>4. Apprenticeships</h3>
       <p>
-        Teams recruit apprentices in areas such as composites, machining, electronics and engineering.
-        Degree apprenticeships combine paid work with a university degree. This is a serious, respected
-        route, not a fallback.
+        You do not need a degree to start a career in Formula 1. Apprenticeships, including degree
+        apprenticeships that let you earn a degree while you work, are a serious, respected route, not a
+        fallback. We cover the roles, levels and how to apply in our{' '}
+        <Link href="/insights/formula-1-apprenticeships-guide">guide to Formula 1 apprenticeships</Link>.
       </p>
       <h3>5. Building experience elsewhere in motorsport</h3>
       <p>
@@ -135,6 +191,18 @@ export default function Article() {
         <li><strong>Teamwork under pressure.</strong> Deadlines are fixed and immovable. Show you can communicate, take feedback and deliver when it matters.</li>
         <li><strong>Attention to detail.</strong> A CV with errors is a red flag in a sport where small mistakes are costly.</li>
       </ol>
+
+      <aside className="article-callout" aria-label="Motorsport mentoring">
+        <p>
+          <strong>Not sure how your own CV would read to a team?</strong>
+        </p>
+        <p>
+          Doug has spent close to 30 years in Formula 1 design and has hired and led engineers. In a
+          mentoring session he will give you a straight view of your CV, your projects and your best route
+          in.{' '}
+          <Link href="/mentoring">See how motorsport mentoring works</Link>.
+        </p>
+      </aside>
 
       <h2>Common mistakes to avoid</h2>
       <ul>

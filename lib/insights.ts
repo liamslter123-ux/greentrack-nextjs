@@ -20,15 +20,15 @@ export interface Insight {
 export const insights: Insight[] = [
   {
     slug: 'how-to-get-into-formula-1-engineering',
-    title: 'How to Get Into Formula 1 as an Engineer: A Practical UK Guide',
+    title: 'How to Become an F1 Engineer: A Former F1 Designer’s Guide',
     description:
-      'How engineers actually get hired in Formula 1: the roles, degrees, Formula Student, placements, apprentices and what teams look for. Practical guidance from a former F1 design lead.',
+      'How hard it really is to become an F1 engineer, the degrees and routes that work, how race engineers get trackside, and what teams look for. From a former F1 design lead.',
     excerpt:
       'The roles, routes and realities of getting hired in Formula 1, from people who have spent decades inside the sport.',
     category: 'Motorsport careers',
     published: '2026-10-20',
-    updated: '2026-10-20',
-    readingMinutes: 8,
+    updated: '2026-12-03',
+    readingMinutes: 10,
     authors: [
       { name: 'Doug Nevill', id: DOUG_ID },
       { name: 'Nicola Nevill', id: NICOLA_ID },
