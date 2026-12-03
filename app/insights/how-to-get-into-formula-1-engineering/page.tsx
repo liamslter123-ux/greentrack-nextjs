@@ -10,7 +10,7 @@ const faqs = [
   {
     question: 'How hard is it to become an F1 engineer?',
     answer:
-      'Very. There are only ten teams, and their graduate schemes and placements get far more applications than they have places. Most people who make it were turned down at least once first. It is not a closed door, though. Teams hire engineers every year, and the ones who get in usually had real project experience, knew exactly which role they wanted, and kept applying.',
+      'Very. There are only eleven teams, and their graduate schemes and placements get far more applications than they have places. Most people who make it were turned down at least once first. It is not a closed door, though. Teams hire engineers every year, and the ones who get in usually had real project experience, knew exactly which role they wanted, and kept applying.',
   },
   {
     question: 'How do you become an F1 race engineer?',
@@ -73,7 +73,7 @@ export default function Article() {
 
       <h2>How hard is it to become an F1 engineer?</h2>
       <p>
-        Very. There are ten teams. Their graduate schemes and placements get far more applications than
+        Very. There are eleven teams. Their graduate schemes and placements get far more applications than
         they have places, and most of the people applying love the sport every bit as much as you do.
       </p>
       <p>Expect to be turned down at least once. Plenty of people who now work in F1 were.</p>
