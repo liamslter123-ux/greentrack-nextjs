@@ -7,6 +7,9 @@ import { DOUG_ID, NICOLA_ID } from '@/lib/site'
 export interface Insight {
   slug: string
   title: string
+  /* Optional title tag text. When set it replaces title in <title> only;
+     the heading still uses title. Written by Salter Socials' SEO autopilot. */
+  seoTitle?: string
   description: string
   /* Short line shown on the hub card */
   excerpt: string

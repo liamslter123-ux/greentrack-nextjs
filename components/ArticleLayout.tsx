@@ -14,7 +14,7 @@ interface FaqItem {
 export function articleMetadata(insight: Insight): Metadata {
   const path = `/insights/${insight.slug}`
   return {
-    title: { absolute: `${insight.title} | GreenTrack` },
+    title: { absolute: `${insight.seoTitle ?? insight.title} | GreenTrack` },
     description: insight.description,
     alternates: { canonical: path },
     authors: insight.authors.map((a) => ({ name: a.name })),
