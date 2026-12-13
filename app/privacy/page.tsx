@@ -53,6 +53,7 @@ export default function Privacy() {
             <h2 className="font-display text-2xl text-charcoal mb-3">How We Use Your Information</h2>
             <ul className="list-disc list-inside space-y-1 ml-2">
               <li>Respond to enquiries and communicate with you</li>
+              <li>Send our monthly email, and text messages if you ticked the box for them, when you join our mailing list</li>
               <li>Provide coaching and facilitation services</li>
               <li>Manage our professional relationship with clients</li>
               <li>Improve our website and services</li>
@@ -64,6 +65,11 @@ export default function Privacy() {
             <h2 className="font-display text-2xl text-charcoal mb-3">Legal Basis for Processing</h2>
             <ul className="list-disc list-inside space-y-1 ml-2">
               <li>Legitimate interests: responding to enquiries and operating our business</li>
+              <li>
+                Consent: our mailing list. You join by signing up on our website, and we only text you if you
+                ticked the separate box for texts. You can withdraw at any time using the unsubscribe link in any
+                email, by replying STOP to a text, or by emailing nicola@greentrackcc.com
+              </li>
               <li>Contract: where data processing is necessary to deliver coaching or facilitation services</li>
               <li>Legal obligation: where required by law</li>
             </ul>
