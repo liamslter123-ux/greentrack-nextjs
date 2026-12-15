@@ -3,10 +3,10 @@
 /**
  * "Stay in the loop" mailing list sign-up, shown at the top of the footer.
  *
- * Sends the sign-up to a GoHighLevel inbound webhook, which should create or
- * update the contact and tag it "newsletter" (and "sms-optin" when the text
- * box is ticked). The webhook address comes from NEXT_PUBLIC_GHL_NEWSLETTER_WEBHOOK.
- * Until that is set, the box does not render at all, so the site never shows
+ * Posts to this site's own /api/newsletter, which checks the request and
+ * saves the sign-up in Lead Scout and, once set up, the GHL webhook (tags
+ * "newsletter", plus "sms-optin" when the text box is ticked). The footer
+ * passes enabled=false when neither is configured, so the site never shows
  * a form that goes nowhere.
  *
  * Consent (PECR / UK GDPR):
@@ -20,8 +20,6 @@ import { useState } from 'react'
 import { useForm, useWatch } from 'react-hook-form'
 import Link from 'next/link'
 
-const WEBHOOK = process.env.NEXT_PUBLIC_GHL_NEWSLETTER_WEBHOOK
-
 interface FormData {
   website: string // honeypot
   email: string
@@ -32,7 +30,7 @@ interface FormData {
 const input =
   'w-full border border-cream/20 rounded-sm px-4 py-3 text-base text-charcoal bg-white placeholder-charcoal/40 focus:outline-none focus:ring-2 focus:ring-gold/50'
 
-export default function NewsletterSignup() {
+export default function NewsletterSignup({ enabled }: { enabled: boolean }) {
   const [status, setStatus] = useState<'idle' | 'done' | 'error'>('idle')
   const {
     register,
@@ -42,26 +40,23 @@ export default function NewsletterSignup() {
   } = useForm<FormData>({ defaultValues: { smsConsent: false } })
   const phone = useWatch({ control, name: 'phone' })
 
-  if (!WEBHOOK) return null
+  if (!enabled) return null
 
   const onSubmit = async (data: FormData) => {
     if (data.website) return // bot filled the hidden field
     const textOk = Boolean(data.phone?.trim()) && data.smsConsent
     try {
-      const res = await fetch(WEBHOOK, {
+      const res = await fetch('/api/newsletter', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          website: data.website,
           email: data.email.trim(),
           phone: data.phone?.trim() || '',
-          emailConsent: true,
           smsConsent: textOk,
-          tags: textOk ? ['newsletter', 'sms-optin'] : ['newsletter'],
-          source: 'greentrackcc.com footer',
-          consentedAt: new Date().toISOString(),
         }),
       })
-      if (!res.ok) throw new Error(`GHL returned ${res.status}`)
+      if (!res.ok) throw new Error(`Sign-up returned ${res.status}`)
       setStatus('done')
     } catch {
       setStatus('error')

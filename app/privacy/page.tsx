@@ -76,6 +76,15 @@ export default function Privacy() {
           </section>
 
           <section>
+            <h2 className="font-display text-2xl text-charcoal mb-3">Who Handles Your Data</h2>
+            <p>
+              Our website and mailing list are run for us by our web provider, Salter Socials Ltd, who store
+              sign-ups securely with their own service providers and use them only to run our mailing list.
+              We never sell your details or share them for anyone else&rsquo;s marketing.
+            </p>
+          </section>
+
+          <section>
             <h2 className="font-display text-2xl text-charcoal mb-3">Data Retention</h2>
             <p>
               We retain personal data only for as long as necessary to fulfil the purposes for which it
