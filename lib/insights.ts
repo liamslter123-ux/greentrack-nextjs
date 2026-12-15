@@ -24,8 +24,9 @@ export const insights: Insight[] = [
   {
     slug: 'how-to-get-into-formula-1-engineering',
     title: 'How to Become an F1 Engineer: A Former F1 Designer’s Guide',
+    seoTitle: "How to Get Into F1 as an Engineer",
     description:
-      'How hard it really is to become an F1 engineer, the degrees and routes that work, how race engineers get trackside, and what teams look for. From a former F1 design lead.',
+      "Degrees, entry routes and what F1 teams really look for, explained by a former F1 design lead who has been on both sides of the process.",
     excerpt:
       'The roles, routes and realities of getting hired in Formula 1, from people who have spent decades inside the sport.',
     category: 'Motorsport careers',
