@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { CheckCircle } from 'lucide-react'
 import Link from 'next/link'
+import { CONTACT_SUBJECTS } from '@/lib/contact-subjects'
 
 interface FormData {
   website: string
@@ -14,15 +15,8 @@ interface FormData {
   message: string
 }
 
-const GHL_WEBHOOK =
-  'https://services.leadconnectorhq.com/hooks/boSlI2IAx383qv6awG2E/webhook-trigger/8405d3a6-b211-44e6-b0af-b6e9d652611b'
-
-const subjects = [
-  'Executive Coaching',
-  'Team Coaching & Facilitation',
-  'Motorsport & Engineering Mentoring',
-  'Other',
-]
+// The subjects live in lib so the server route can refuse anything else.
+const subjects = CONTACT_SUBJECTS
 
 const inputBase =
   'w-full border rounded-sm px-4 py-3 text-base text-charcoal bg-white placeholder-charcoal/35 transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-green/30'
@@ -46,18 +40,21 @@ export default function ContactForm() {
     const firstName = data.name.split(' ')[0]
 
     try {
-      const res = await fetch(GHL_WEBHOOK, {
+      // Our own server checks the enquiry and sends it to GHL
+      // (app/api/contact), so the GHL address never reaches the browser.
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          firstName,
+          name: data.name,
           email: data.email,
           phone: data.phone || '',
           subject: data.subject,
           message: data.message,
+          website: data.website,
         }),
       })
-      if (!res.ok) throw new Error(`GHL returned ${res.status}`)
+      if (!res.ok) throw new Error(`Contact form returned ${res.status}`)
     } catch {
       /* Fallback: open mailto if webhook fails */
       const body = [
